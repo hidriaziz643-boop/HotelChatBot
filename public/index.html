@@ -1,0 +1,182 @@
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WellnessChat</title>
+    <script src="/js/jquery.js"></script>
+    <link rel="stylesheet" href="./css/sty3.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <h1 class="hotel-name">WELLNESS Hotels</h1>
+    </header>
+    <div id="introMessage" style="border:1px solid #ccc; padding:10px; margin-bottom:10px; background:#f9f9f9;">
+  <p><p>
+  Willkommen! Dieser Chatbot dient nicht nur zur Unterstützung bei Zimmerreservierungen, 
+  sondern informiert Sie auch über unser Hotel, unsere Spa- und Restaurantangebote sowie Aktivitäten vor Ort. <br><br>
+  Der Chatbot behandelt ausschließlich diese Themenbereiche und ist darauf spezialisiert, 
+  mehrere aufeinanderfolgende Reservierungen getrennt voneinander durchzuführen. <br><br>
+  Bitte beachten Sie: Bereits bestehende Reservierungen können über diesen Chat nicht verwaltet oder geändert werden.
+</p>
+</p>
+  <button id="startChat">Starten</button>
+    </div>
+    <div class="chatlayout" style="display:none;">
+        <div class="user-list-container">
+            <div class="user-list-header">
+                <h3>Active Kunden</h3>
+            </div>
+            <div id="users" class="user-list"></div>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2> Hotel Chat Support</h2>
+            </div>
+            <div id="msgs" class="chat-messages" style="overflow-y: auto; height: 400px;"></div>
+
+            <form id="chatForm" autocomplete="off">
+                <label for="msg" class="sr-only">Nachricht</label>
+                <input id="msg" name="msg" placeholder="Schreiben Sie einfach etwas..." type="text" />
+                <button id="sendBtn" type="submit">Send</button>
+            </form>
+        </div>
+    
+    </div>
+        <footer class="site-footer">
+  <div class="footer-content">
+    <section class="footer-section">
+      <h2>Impressum</h2>
+      <p>
+        Project: Wellness Hotels<br />
+        Matrikelnummer: 22410921<br />
+        Bachlor: Cyber Security<br />
+        Telefon: +49 160 96516679<br />
+        E-Mail: aziz.hidri@stud.th-deg.de</p>
+    </section>
+    <section class="footer-section">
+      <h2>Datenschutz</h2>
+      <p>
+        Wir nehmen den Schutz Ihrer persönlichen Daten ernst.
+  <span class="tooltip-container">
+    <a href="#">Datenschutzerklärung</a>
+    <span class="tooltip-text" role="tooltip">
+      Dieser Chat dient ausschließlich der Vorbereitung und Durchführung Ihrer Zimmerreservierung.
+      Wir erfassen dabei die von Ihnen eingegebenen personenbezogenen Daten
+      (Vor- und Nachname, Telefonnummer, E‑Mail‑Adresse sowie ggf. Reisedaten).
+      Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. b DSGVO zur Durchführung vorvertraglicher Maßnahmen bzw. zur Vertragserfüllung.
+      Ihre Angaben werden vertraulich behandelt, nicht zu Werbezwecken verwendet und nicht an Dritte weitergegeben.
+      Nach Abschluss der Kommunikation, spätestens jedoch 30 Tage nach Ihrem letzten Kontakt, werden die Daten automatisiert gelöscht.
+      Funktionale Cookies werden ausschließlich eingesetzt, um den Chat-Dienst bereitzustellen; es findet kein Marketing-Tracking statt.
+      Weitere Informationen zu Ihren Rechten (Auskunft, Berichtigung, Löschung) finden Sie in unserer ausführlichen Datenschutzerklärung.
+    </span>
+  </span>
+</p>
+
+    </section>
+  </div>
+</footer>
+    <script>
+  $(function () {
+    $('#startChat').on('click', function () {
+      $('#introMessage').hide();
+      $('.chatlayout').show();
+      startChat();
+    });
+
+    function startChat() {
+      var kundeId;
+      function generateId() {
+        return 'id-' + Math.random().toString(36).substr(2, 9);
+      }
+
+      var socket = new WebSocket('ws://localhost:8082/', 'chat');
+      var name;
+
+      socket.onopen = function () {
+        let userInput = prompt("Hallo! Schreiben Sie Ihren Namen bitte.");
+        kundeId = generateId(); // jeder user wird mit einem id geeignet damit wenn wir denselben name haben hab das bot kein problem
+        if (!userInput || userInput.trim() === "") {
+          name = "Kunde" + Math.floor(Math.random() * 700);
+        } else {
+          name = userInput.trim();
+        }
+        name = name + Math.floor(Math.random() * 1000);
+        socket.send(JSON.stringify({ type: "join", name: name, id: kundeId }));
+      };
+
+      $('#chatForm').on('submit', function (e) {
+        e.preventDefault();
+        let msg = $('#msg').val().trim();
+        if (msg.length === 0) return;
+        let messageObject = {
+          type: "msg",
+          msg: msg,
+          sender: name,
+          id: kundeId
+        };
+        socket.send(JSON.stringify(messageObject));
+        $('#msg').val('');
+      });
+
+      socket.onmessage = function (event) {
+        var data = JSON.parse(event.data);
+        console.log(data);
+        switch (data.type) {
+          case 'msg':
+            const isBot = data.sender === "MegaBot";
+            const time = new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+            const senderName = data.sender || data.name || "Unbekannt";
+
+            const msgObj = $(`
+              <div class="message ${isBot ? 'bot-message' : 'user-message'}">
+                <div class="message-sender">${senderName}:</div>
+                <div class="message-content">${data.msg}</div>
+                <div class="message-time">${time}</div>
+              </div>
+            `);
+
+            if (isBot) {
+              let typing = showTypingIndicator();
+              setTimeout(() => {
+                typing.remove();
+                $('#msgs').append(msgObj);
+                scrollMessagesToBottom();
+              }, 500);
+            } else {
+              $('#msgs').append(msgObj);
+              scrollMessagesToBottom();
+            }
+            break;
+
+          case 'join':
+            $('#users').empty();
+            data.names.forEach(user => {
+              const displayName = user.name;
+              $('#users').append(`
+                <div class="user-item">
+                  <div class="user-status"></div>
+                  <div class="user-name">${displayName}</div>
+                </div>
+              `);
+            });
+            break;
+        }
+      };
+      function showTypingIndicator() {
+        const typing = $('<div class="typing-indicator">MegaBot antwortet...</div>');
+        $('#msgs').append(typing);
+        scrollMessagesToBottom();
+        return typing;
+      }
+
+      function scrollMessagesToBottom() {
+        $('#msgs').scrollTop($('#msgs')[0].scrollHeight);
+      }
+    }
+  });
+</script>
+
+</body>
+</html>

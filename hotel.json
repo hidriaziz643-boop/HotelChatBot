@@ -1,0 +1,256 @@
+{
+  "spa": {
+    "schlusselworte": ["spa","wellness","massage","sauna","dampfbad","körperpflege","entspannung"],
+    "antwort1": [
+      "Unser Spa-Bereich bietet Sauna, Dampfbad, Massagen sowie ein beheiztes hallenbad. Geöffnet ist er täglich von 10 bis 20 Uhr.",
+      "Wenn Sie Entspannung suchen: Unser Wellnessbereich mit Sauna , Dampfbad, Pool und Massagen ist täglich von 10 bis 20 Uhr für Sie geöffnet.",
+      "Unser Spa? Pure Erholung! Sauna, Dampfbad, Massagen - und das täglich von 10 bis 20 Uhr geöffnet."
+    ],
+    "frage1": [
+      "Interessieren Sie sich für weitere Informationen?",
+      "Möchten Sie Details zu den Angeboten erhalten?"
+    ],
+    "ja1": [
+      "Sehr gerne! 😊",
+      "Natürlich! 😊",
+      "Prima! 😊"
+    ],
+    "details": [
+      "Hier sind alle Informationen zum Wellnesspaket mit Preisen und Buchungsmöglichkeiten",
+      "**Wellness-Angebote unseres Hotel:**",
+      "• Tagespass Spa: 85€ (inkl. Sauna, Pool, Teebereich)",
+      "• Klassische Massage (60min): 120€",
+      "• Premium-Paket: 290€ p.P. (Massage + 3-Gänge-Menü + Tagespass)",
+      "• Private Spa-Suite (3h): 450€ (max. 2 Personen)",
+      "*Alle Preise inkl. MwSt. Buchung mind. 48h im Voraus. Bademantelverleih: 15€*",
+      "**Bei Fragen:** Wellness-Team: +49 7221 9000 | wellness@hotel-brenners.de"
+    ],
+    "frage2": [
+      "Darf ich etwas für Sie reservieren?",
+      "Wünschen Sie eine Reservierung?"
+    ],
+    "ja2": [
+      "Prima! Ich benötige ein paar Informationen. Welches Angebot möchten Sie reservieren?",
+      "Sehr gerne! Für welches Angebot möchten Sie die Reservierung tätigen?",
+      "Perfekt! Um fortzufahren, sagen Sie mir bitte, welches Angebot Sie interessiert."
+    ],
+    "angebote": [
+      "Bitte geben Sie die Nummer oder den korrekt geschriebenen Namen an",
+      "1️⃣ Tagespass Spa: 85€ (inkl. Sauna, Pool, Teebereich)",
+      "2️⃣ Klassische Massage (60min): 120€",
+      "3️⃣ Premium-Paket: 290€ p.P. (Massage + Menü + Tagespass)",
+      "4️⃣ Private Spa-Suite (3h): 450€ (max. 2 Personen)"
+    ],
+    "negative": [
+      "Kein Problem, falls Sie später Fragen haben, sind wir jederzeit für Sie da! 😊",
+      "Alles klar, vielleicht möchten Sie es sich ja später überlegen. 😊",
+      "Verstanden, wenn Sie sich umentscheiden, geben Sie uns einfach Bescheid 😊"
+    ]
+  },
+
+  "restaurant": {
+    "schlusselworte": ["restaurant","essen","küche","Speisen","Spezialitäten","abendessen","Frühstück","buffet","menu"],
+    "antwort1": [
+      "Unser Restaurant bietet regionale und internationale Küche mit frischen Zutaten. Geöffnet von 7 bis 10 Uhr (Frühstück), 12-14 Uhr (Mittag) und 18-22 Uhr (Abend).",
+      "Genießen Sie unsere unglaublich leckere Küche! Täglich Buffet ist für Sie von 7 bis 10 Uhr (Frühstück), 12-14 Uhr (Mittag) und 18-22 Uhr (Abend) geöffnet.",
+      "Unser Küchenchef kreiert täglich frische Menüs - Fragen Sie mal nach unseren Tagesempfehlungen!"
+    ],
+    "frage1": [
+      "Interessieren Sie sich für weitere Informationen?",
+      "Möchten Sie Details zu den Angeboten erhalten?"
+    ],
+    "ja1": [
+      "Sehr gerne! 😊",
+      "Natürlich! 😊",
+      "Prima! 😊"
+    ],
+    "details": [
+      "Hier eine Übersicht mit allen wichtigen Informationen, Preisen und Reservierungsmöglichkeiten.",
+      "**Restaurant Preise (WELLNESS Restaurant):**",
+      "• Frühstücksbuffet: 42€ p.P.",
+      "• 3-Gänge-Menü: 98€ (ohne Wein)",
+      "• Degustationsmenü (7 Gänge): 195€",
+      "• Kinderportionen: 22€ (unter 12 Jahren)",
+      "*Reservierungspflicht. Smart Casual Dresscode. Vegan/Allergiker: Bitte vorher anfragen.*",
+      "**Reservierungen:** Gastro-Service: +49 30 22610 | restaurant@wellness.de"
+    ],
+    "frage2": [
+      "Darf ich etwas für Sie reservieren?",
+      "Wünschen Sie eine Reservierung?"
+    ],
+    "ja2": [
+      "Prima! Ich benötige ein paar Informationen. Welches Angebot möchten Sie reservieren?",
+      "Sehr gerne! Für welches Angebot möchten Sie die Reservierung tätigen?",
+      "Perfekt! Um fortzufahren, sagen Sie mir bitte, welches Angebot Sie interessiert."
+    ],
+    "angebote": [
+      "Bitte geben Sie die Nummer oder den korrekt geschriebenen Namen an",
+      "1️⃣ Frühstücksbuffet: 42€ p.P.",
+      "2️⃣ 3-Gänge-Menü: 98€",
+      "3️⃣ Degustationsmenü (7 Gänge): 195€",
+      "4️⃣ Kinderportionen: 22€"
+    ],
+    "negative": [
+      "Kein Problem, unser Restaurant ist auch ohne Reservierung zugänglich (je nach Verfügbarkeit). 😊",
+      "Verstanden, vielleicht später. Wir haben auch Room-Service, falls Sie lieber im Zimmer essen möchten. 😊",
+      "Alles klar, bei Fragen stehen wir gerne zur Verfügung! 😊"
+    ]
+  },
+
+  "zimmer": {
+    "schlusselworte": ["zimmer", "suite", "unterkunft", "übernachtung", "hotelzimmer", "doppelzimmer", "einzelzimmer", "familienzimmer"],
+    "antwort1": [
+      "Wir bieten verschiedene Zimmerkategorien: Standard, Deluxe und Suite - alle mit Bad, TV und kostenlosem WLAN.",
+      "Unsere Zimmer: Einzel-, Doppel- und Familienzimmer, sowie exklusive Suiten mit Balkon und Seeblick.",
+      "Moderne Zimmer mit Klimaanlage, Safe und Minibar stehen zur Auswahl - möchten Sie Details?"
+    ],
+    "frage1": [
+      "Interessieren Sie sich für weitere Informationen?",
+      "Möchten Sie Details zu den Angeboten erhalten?"
+    ],
+    "ja1": [
+      "Sehr gerne! 😊",
+      "Natürlich! 😊",
+      "Prima! 😊"
+    ],
+    "details": [
+      "Alle Details zum Angebot – inklusive Preisen und Buchung – finden Sie hier.",
+      "**Zimmerpreise pro Nacht (WELLNESS accomadation):**",
+      "• Standard-Doppelzimmer: 320€ (inkl. Frühstück)",
+      "• Deluxe mit Balkon: 450€ (inkl. Minibar + Saunazugang)",
+      "• Familien-Suite (4 Pers.): 680€ (2 Schlafzimmer)",
+      "• Luxus-Suite mit Privat-Spa: 1.200€ (Whirlpool auf Terrasse)",
+      "*Preise saisonabhängig. Stadtsteuer: 5€/Nacht extra. Kostenlose Stornierung bis 14 Tage vor Anreise.*",
+      "**Buchungshotline:** Rezeption: +49 8823 180 | info@WELLNESS-zimmer.de"
+    ],
+    "frage2": [
+      "Darf ich etwas für Sie reservieren?",
+      "Wünschen Sie eine Reservierung?"
+    ],
+    "ja2": [
+      "Prima! Ich benötige ein paar Informationen. Welches Angebot möchten Sie reservieren?",
+      "Sehr gerne! Für welches Angebot möchten Sie die Reservierung tätigen?",
+      "Perfekt! Um fortzufahren, sagen Sie mir bitte, welches Angebot Sie interessiert."
+    ],
+    "angebote": [
+      "Bitte geben Sie die Nummer oder den korrekt geschriebenen Namen an",
+      "1️⃣ Standard-Doppelzimmer: 320€ (inkl. Frühstück)",
+      "2️⃣ Deluxe mit Balkon: 450€",
+      "3️⃣ Familien-Suite (4 Personen): 680€",
+      "4️⃣ Luxus-Suite mit Privat-Spa: 1.200€"
+    ],
+    "negative": [
+      "Kein Problem, unsere Rezeption hilft jederzeit bei Zimmeranfragen.",
+      "Verstanden, vielleicht später. Wir haben oft Last-Minute-Angebote.",
+      "Alles klar, bei Fragen zu unseren Zimmern einfach fragen!"
+    ]
+  },
+
+  "aktivitäten": {
+    "schlusselworte": ["aktivitäten", "golf", "tennis", "wandern", "sport", "freizeit", "ausflug", "biken", "schwimmen"],
+    "antwort1": [
+      "Aktivitäten bei uns: Golfplatz (5km), Tennisplätze (vor Ort), Wanderwege, Fahrradverleih und geführte Ausflüge.",
+      "Sportmöglichkeiten: 3 Tennisplätze, Fitnessraum, Schwimmbad und Golfpartnerschaft mit Platzkonditionen.",
+      "Für Aktivurlauber: Tennis, Golf, Wanderkarten, E-Bike-Verleih und Yogakurse - was interessiert Sie?"
+    ],
+    "frage1": [
+      "Interessieren Sie sich für weitere Informationen?",
+      "Möchten Sie Details zu den Angeboten erhalten?"
+    ],
+    "ja1": [
+      "Sehr gerne! 😊",
+      "Natürlich! 😊",
+      "Prima! 😊"
+    ],
+    "details": [
+      "Im Folgenden finden Sie eine vollständige Beschreibung mit Preisangaben und Buchungshinweisen",
+      "**Aktivitäten:**",
+      "• Golf (18 Löcher): 90€ (Green Fee für Gäste)",
+      "• Privat Tennisstunde: 60€/h",
+      "• E-Bike-Verleih: 35€/Tag",
+      "• Geführte Wanderung: 45€ p.P. (halbtags)",
+      "*Equipment-Reservierung 24h im Voraus. Preise inkl. MwSt.*",
+      "📞 Aktivitäten-Büro: +49 8821 9430 | aktiv@wellness.de"
+    ],
+    "frage2": [
+      "Darf ich etwas für Sie reservieren?",
+      "Wünschen Sie eine Reservierung?"
+    ],
+    "ja2": [
+      "Prima! Ich benötige ein paar Informationen. Welches Angebot möchten Sie reservieren?",
+      "Sehr gerne! Für welches Angebot möchten Sie die Reservierung tätigen?",
+      "Perfekt! Um fortzufahren, sagen Sie mir bitte, welches Angebot Sie interessiert."
+    ],
+    "angebote": [
+      "Bitte geben Sie die Nummer oder den korrekt geschriebenen Namen an",
+      "1️⃣ Golf (18 Löcher): 90€",
+      "2️⃣ Privat Tennisstunde: 60€/h",
+      "3️⃣ E-Bike-Verleih: 35€/Tag",
+      "4️⃣ Geführte Wanderung (halbtags): 45€"
+    ],
+    "negative": [
+      "Kein Problem, unsere Aktivitäten-Liste erhalten Sie jederzeit an der Rezeption.",
+      "Verstanden, vielleicht finden Sie später etwas Passendes in unserem Programm.",
+      "Alles klar, unser Concierge berät Sie gerne persönlich!"
+    ]
+  
+
+
+    },
+   "reservierung_info": {
+        "fragen": [
+        "Wie lautet Ihr Vorname?",
+        "Wie lautet Ihr Nachname?",
+        "Für welches Datum möchten Sie buchen?",
+        "Für wie viele Personen möchten Sie buchen?",
+        "Wie lautet Ihre Telefonnummer?",
+        "Wie lautet Ihre E-Mail-Adresse?"
+    ],
+        "positive_antworten": [
+        "Danke für die Informationen. Ihre Reservierung wird bearbeitet.Wir bestätigen Ihre Buchung per telefonate."
+  ],
+        "negative_antworten": [
+        "Reservierung abgebrochen. Wenn Sie es sich anders überlegen, bin ich jederzeit für Sie da."
+  ]
+},
+"nichtverstanden": {
+  "antwort1": [
+    "Entschuldigung, ich habe Sie leider nicht verstanden. Wie kann ich Ihnen helfen? Unser Hotel ist hervorragend! Wir haben ein schickes Restaurant, moderne Zimmer, spannende Aktivitäten und ein Spa.",
+    "Leider habe ich Sie nicht verstanden. Darf ich Ihnen unser Hotel kurz vorstellen? Wir bieten ein erstklassiges Restaurant, komfortable Zimmer, abwechslungsreiche Aktivitäten und einen Spa-Bereich.",
+    "Es tut mir leid, ich habe Sie nicht ganz verstanden. Unser Hotel verfügt über ein stilvolles Restaurant, moderne Zimmer, vielfältige Aktivitäten und einen entspannenden Spa-Bereich."
+  ],
+  "frage1": [
+    "Möchten Sie Informationen zu einem dieser Themen erhalten? Bitte wählen Sie ein Thema aus.",
+    "Sind Sie an Details zu einem dieser Angebote interessiert? Wählen Sie bitte eines der folgenden Themen aus.",
+    "Zu welchem Bereich möchten Sie mehr erfahren? Bitte wählen Sie aus den folgenden Optionen."
+  ],
+  "gelegenheiten": [
+    "Bitte geben Sie die Nummer oder den korrekt geschriebenen Namen an:",
+    "1️⃣ Unser Spa",
+    "2️⃣ Unsere Zimmer",
+    "3️⃣ Unsere Aktivitäten",
+    "4️⃣ Unser Restaurant"
+  ],
+  "abbruch": [
+    "❌ Die Reservierung wurde storniert. Wenn Sie etwas anderes brauchen, bin ich gerne für Sie da 😊.",
+    "🗑️ Alles klar, die Reservierung ist storniert. Ich stehe Ihnen zur Verfügung, falls Sie weitere Fragen haben 💬.",
+    "✅ Reservierung erfolgreich abgebrochen. Sagen Sie einfach Bescheid, wenn ich Ihnen sonst noch helfen kann 🤗!"
+  ],
+  "weiter": [
+    "Kein Problem 😊. Dann machen wir einfach weiter.",
+    "Alles gut 👍. Wir können gerne weitermachen.",
+    "Natürlich! 😊 Lassen Sie uns fortfahren."
+  ],
+  
+  "stornierung": [
+    "Möchten Sie die Reservierung wirklich stornieren? Bitte bestätigen Sie mit 'ja' oder 'nein'.  🤔",
+    "Möchten Sie die Reservierung wirklich stornieren? Könnten Sie bitte mit 'ja' oder 'nein' antworten❓",
+    "Möchten Sie die Reservierung wirklich stornieren? 🛑Zur Bestätigung bitte 'ja' oder 'nein' eingeben. "
+  ]
+
+
+}
+
+
+
+}
